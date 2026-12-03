@@ -2,7 +2,7 @@
 
 @file:CompilerOptions("-jvm-target", "25")
 @file:DependsOn("com.github.ajalt.clikt:clikt-jvm:5.2.1")
-@file:DependsOn("org.ossreviewtoolkit:model:99.3.0")
+@file:DependsOn("org.ossreviewtoolkit:model:100.0.0")
 
 import com.fasterxml.jackson.dataformat.yaml.YAMLGenerator
 import com.fasterxml.jackson.dataformat.yaml.YAMLMapper
